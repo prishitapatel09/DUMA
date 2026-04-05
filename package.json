@@ -1,0 +1,23 @@
+{
+  "name": "duma",
+  "version": "1.0.0",
+  "description": "E-Commerce Alerting Backend - push notifications, cart recovery, inventory tracking",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "notifications",
+    "fcm",
+    "cart-recovery",
+    "inventory"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1"
+  }
+}
